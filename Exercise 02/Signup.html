@@ -1,0 +1,100 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sign Up Form</title>
+</head>
+<body>
+
+<h2>Sign Up</h2>
+
+<form action="#" method="post" onsubmit="alert('Sign up submitted successfully!'); return false;">
+
+    <fieldset>
+
+        <legend>1 Your Basic Info</legend>
+
+        <label for="name">Name:</label>
+        <br>
+        <input type="text" id="name" name="user_name">
+
+        <br><br>
+
+        <label for="email">Email:</label>
+        <br>
+        <input type="email" id="email" name="user_email">
+
+        <br><br>
+
+        <label for="password">Password:</label>
+        <br>
+        <input type="password" id="password" name="user_password">
+
+        <br><br>
+
+        <label>Age:</label>
+        <br>
+
+        <input type="radio" id="under13" name="age" value="under13">
+        <label for="under13">Under 13</label>
+
+        <br>
+
+        <input type="radio" id="over13" name="age" value="over13">
+        <label for="over13">Over 13</label>
+
+    </fieldset>
+
+    <br>
+
+    <fieldset>
+
+        <legend>2 Your Profile</legend>
+
+        <label for="bio">Bio:</label>
+        <br>
+        <textarea id="bio" name="user_bio"></textarea>
+
+        <br><br>
+
+        <label for="job">Job Role:</label>
+        <br>
+
+        <select name="job_role" id="job">
+            <option value="frontend">Front-End Developer</option>
+            <option value="backend">Back-End Developer</option>
+            <option value="designer">Designer</option>
+            <option value="student">Student</option>
+        </select>
+
+        <br><br>
+
+        <label>Interests:</label>
+        <br>
+
+        <input type="checkbox" id="development"
+        name="interests" value="development">
+        <label for="development">Development</label>
+
+        <br>
+
+        <input type="checkbox" id="design"
+        name="interests" value="design">
+        <label for="design">Design</label>
+
+        <br>
+
+        <input type="checkbox" id="business"
+        name="interests" value="business">
+        <label for="business">Business</label>
+
+    </fieldset>
+
+    <br>
+
+    <button type="submit">Sign Up</button>
+
+</form>
+
+</body>
+</html>
