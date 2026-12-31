@@ -1,0 +1,45 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Exercise 1 - Table</title>
+</head>
+<body style="margin: 0;">
+
+<table border="1" cellpadding="5" cellspacing="2"
+       width="100%" style="height: 100vh;">
+
+    <tr>
+        <td colspan="3" height="65"></td>
+        <td></td>
+        <td rowspan="3"></td>
+    </tr>
+
+    <tr>
+        <td></td>
+        <td rowspan="2"></td>
+        <td></td>
+        <td></td>
+    </tr>
+
+    <tr>
+        <td rowspan="2"></td>
+        <td></td>
+        <td></td>
+    </tr>
+
+    <tr>
+        <td colspan="3"></td>
+        <td></td>
+    </tr>
+
+    <tr>
+        <td></td>
+        <td></td>
+        <td colspan="3"></td>
+    </tr>
+
+</table>
+
+</body>
+</html>
